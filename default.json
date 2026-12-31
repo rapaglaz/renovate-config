@@ -3,7 +3,7 @@
   "description": "Base configuration for all repositories of rapaglaz",
   "extends": ["config:best-practices", ":disableDependencyDashboard"],
   "timezone": "Europe/Berlin",
-  "schedule": ["* 0-9 * * 1"],
+  "schedule": ["* 0-17 * * 2"],
   "labels": ["dependencies"],
   "prHourlyLimit": 3,
   "minimumReleaseAge": "3 days",

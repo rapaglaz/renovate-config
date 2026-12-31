@@ -2,7 +2,7 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "Dependency Dashboard with approval of risky updates",
   "extends": [":dependencyDashboard"],
-  "dependencyDashboardLabels": ["dependencies"],
+  "dependencyDashboard": { "labels": ["dependencies"] },
   "packageRules": [
     {
       "description": "Major updates need approval in the dashboard",
